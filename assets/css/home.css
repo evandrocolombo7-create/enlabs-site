@@ -12,7 +12,7 @@ body{overflow-x:hidden;}
 /* ---------- scroll stage ---------- */
 .ec-stage{position:relative;height:600vh;}
 .ec-anchor{position:absolute;height:1px;width:1px;}
-.ec-anchor--work{top:110vh;}
+.ec-anchor--services{top:110vh;}
 .ec-anchor--about{top:270vh;}
 .ec-anchor--contact{top:450vh;}
 .ec-sticky{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;}
@@ -68,11 +68,11 @@ body{overflow-x:hidden;}
   .ec-scroll-arrow{animation:none !important;opacity:.6 !important;}
 }
 
-/* ---------- overlays: work / about / contact ---------- */
+/* ---------- overlays: services / about / contact ---------- */
 .ec-overlay{position:absolute;inset:0;opacity:0;pointer-events:none;background:var(--void);}
-.ec-overlay--work{z-index:4;background:rgba(11,10,16,.45);}
-.ec-overlay--about{z-index:5;}
-.ec-overlay--contact{z-index:6;background:transparent;}
+.ec-overlay--services{z-index:5;background:rgba(11,10,16,.8);}
+.ec-overlay--about{z-index:6;}
+.ec-overlay--contact{z-index:7;background:transparent;}
 .ec-overlay-img{
   position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
   object-position:center 25%;filter:grayscale(1) contrast(1.05);
@@ -93,33 +93,21 @@ body{overflow-x:hidden;}
   color:var(--mist);max-width:62ch;white-space:pre-line;
 }
 
-/* ---------- work: horizontal project scroller ---------- */
-.ec-work-scroll{
-  display:flex;gap:4px;width:100%;overflow-x:auto;padding-bottom:16px;
-  -webkit-overflow-scrolling:touch;scrollbar-color:var(--line-strong) transparent;
+/* ---------- services: three rows ---------- */
+.ec-svc-rows{border-top:1px solid var(--line);}
+.ec-svc-row{
+  display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr) auto;gap:24px;align-items:center;
+  padding:clamp(20px,3.6vh,36px) 0;border-bottom:1px solid var(--line);
+  transition:border-color var(--duration-standard) var(--ease-standard);
 }
-.ec-work-scroll::-webkit-scrollbar{height:4px;}
-.ec-work-scroll::-webkit-scrollbar-track{background:var(--line);}
-.ec-work-scroll::-webkit-scrollbar-thumb{background:var(--smoke);border-radius:0;}
-.ec-work-item{
-  position:relative;flex:0 0 auto;width:clamp(300px,32vw,460px);aspect-ratio:4/3;
-  overflow:hidden;display:block;background:var(--graphite);
+.ec-svc-row:hover{border-bottom-color:var(--mist);}
+.ec-svc-name{
+  font:800 clamp(28px,3.6vw,52px)/1 var(--font-display);letter-spacing:var(--tracking-title);color:var(--mist);
 }
-.ec-work-item img{
-  width:100%;height:100%;object-fit:cover;display:block;
-  transition:transform var(--duration-slow) var(--ease-standard);
-}
-.ec-work-item:hover img{transform:scale(1.04);}
-.ec-work-item::after{
-  content:"";position:absolute;inset:auto 0 0 0;height:45%;pointer-events:none;
-  background:linear-gradient(to top,rgba(11,10,16,.85),rgba(11,10,16,0));
-}
-.ec-work-label{
-  position:absolute;left:18px;bottom:16px;z-index:1;
-  display:flex;flex-direction:column;gap:8px;
-  font:800 clamp(20px,1.8vw,26px)/1 var(--font-display);letter-spacing:var(--tracking-title);
-  color:var(--mist);
-}
+.ec-svc-desc{display:flex;flex-direction:column;gap:12px;font-size:17px;line-height:1.4;color:var(--mist);}
+.ec-svc-desc .ec-label{line-height:1.6;}
+.ec-svc-row svg{color:var(--smoke);transition:transform var(--duration-standard) var(--ease-standard),color var(--duration-standard) var(--ease-standard);}
+.ec-svc-row:hover svg{transform:translateX(6px);color:var(--mist);}
 
 /* ---------- contact ---------- */
 .ec-contact-body{
@@ -138,20 +126,27 @@ body{overflow-x:hidden;}
 }
 .ec-socials a:hover{color:var(--mist);border-bottom-color:var(--line-strong);}
 
+/* ---------- notebooks baixos: o texto longo não encosta no menu ---------- */
+@media (min-width:821px) and (max-height:820px){
+  .ec-overlay-inner{padding-top:64px;}
+  .ec-overlay--about .ec-overlay-head{gap:12px;margin-bottom:20px;}
+  .ec-overlay--about .ec-title{font-size:44px;}
+  .ec-about-body{font-size:14px;line-height:1.5;}
+}
+
 /* ---------- mobile (<=820px) ---------- */
 @media (max-width:820px){
   /* logo + scroll arrows: stack instead of cramming side by side */
   .ec-logo-row{flex-direction:column;gap:28px;}
 
-  /* work: bigger single-card thumbs on mobile */
-  .ec-work-item{width:88vw;}
-
-  /* work / about / contact: align to top, tighten spacing, and allow internal scroll instead of hard-clipping long text */
+  /* services / about / contact: align to top, tighten spacing, and allow internal scroll instead of hard-clipping long text */
   .ec-overlay-inner{
     justify-content:flex-start;
     padding-top:88px;padding-bottom:20px;
     overflow-y:auto;-webkit-overflow-scrolling:touch;
   }
+  .ec-svc-row{grid-template-columns:1fr auto;gap:10px 16px;}
+  .ec-svc-desc{grid-column:1 / -1;grid-row:2;gap:8px;font-size:16px;}
   .ec-overlay-head{gap:12px;margin-bottom:20px;}
   .ec-about-body{font-size:14px;line-height:1.55;}
   .ec-overlay-scrim{background:rgba(11,10,16,.82);}

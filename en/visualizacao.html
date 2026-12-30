@@ -3,106 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Archviz — enlabs CGI for Architecture and Real Estate Developments</title>
-<meta name="description" content="A selection of archviz and CGI images for architecture projects, by enlabs CGI for Architecture and Real Estate Developments.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Syne:wght@400;500;700;800&display=swap">
-<link rel="stylesheet" href="../assets/css/enlabs.css?v=2">
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-<link rel="manifest" href="/site.webmanifest">
-<meta name="theme-color" content="#0B0A10">
+<title>Our services — enlabs</title>
+<link rel="canonical" href="https://enlabs.com.br/en/nossos-servicos.html">
+<meta http-equiv="refresh" content="0; url=nossos-servicos.html#render-3d">
+<link rel="stylesheet" href="../assets/css/enlabs.css?v=3">
 </head>
 <body>
-
-<nav class="ec-nav">
-  <a class="ec-nav-logo" href="index.html#home" aria-label="enlabs"><span class="ec-wm">enlabs<i></i></span></a>
-  <div class="ec-nav-links" data-nav-links>
-    <a href="index.html#home">Home</a>
-    <a href="visualizacao.html" class="is-active">Our work</a>
-    <a href="index.html#about">About</a>
-    <a href="index.html#contact">Contact</a>
-  </div>
-  <button class="ec-nav-toggle" type="button" data-nav-toggle aria-label="Open menu" aria-expanded="false">
-    <span></span><span></span><span></span>
-  </button>
-</nav>
-
-<div class="ec-lang">
-  <a href="../visualizacao.html">PT</a>
-  <span class="ec-lang-sep">/</span>
-  <span class="is-current">EN</span>
-</div>
-
-<section class="ec-intro">
-  <img class="ec-intro-img" src="../uploads/TACK-NEXUS-FACHADA.jpg" alt="Tack Nexus facade">
-  <div class="ec-intro-scrim"></div>
-  <div class="ec-intro-inner">
-    <span class="ec-idx">/ Archviz</span>
-    <p class="ec-intro-lede">A selection of images produced throughout my journey as an archviz artist.</p>
-  </div>
-</section>
-
-<div class="ec-archive">
-  <a class="ec-archive-item" href="projeto-tack-nexus.html">
-    <img src="../uploads/TACK-NEXUS-FACHADA.jpg" alt="Render — Tack Nexus, night facade">
-    <span class="ec-archive-label"><span class="ec-idx">/ 01</span>Tack Nexus</span>
-  </a>
-  <a class="ec-archive-item" href="projeto-tack-lift.html">
-    <img src="../uploads/tack-lift/capa.jpg" alt="Render — Tack Lift, tower">
-    <span class="ec-archive-label"><span class="ec-idx">/ 02</span>Tack Lift</span>
-  </a>
-  <a class="ec-archive-item" href="projeto-viver-mais.html">
-    <img src="../uploads/viver-mais/capa.jpg" alt="Render — Viver Mais, facade">
-    <span class="ec-archive-label"><span class="ec-idx">/ 03</span>Viver Mais</span>
-  </a>
-  <a class="ec-archive-item" href="projeto-granps-grange.html">
-    <img src="../uploads/granps-grange/capa.jpg" alt="Render — Granps Grange, rustic interior">
-    <span class="ec-archive-label"><span class="ec-idx">/ 04</span>Granps Grange</span>
-  </a>
-  <a class="ec-archive-item" href="projeto-el-torre01.html">
-    <img src="../uploads/EL-TORRE01-FACHADA%20BASE.jpg" alt="Render — El Torre 01, daytime facade">
-    <span class="ec-archive-label"><span class="ec-idx">/ 05</span>El Torre 01</span>
-  </a>
-  <a class="ec-archive-item" href="projeto-casa-patio.html">
-    <img src="../uploads/replicate-prediction-0qsf81y7nnrn80cwwevswjmxvm%20copiar.jpg" alt="Render — interior integrated with pool">
-    <span class="ec-archive-label"><span class="ec-idx">/ 06</span>Casa Pátio Coberto</span>
-  </a>
-</div>
-
-<footer class="ec-footer">
-  <span class="ec-hlockup"><span class="ec-wm">enlabs<i></i></span><span class="ec-hlockup-ds">architectural visualization lab</span></span>
-  <span class="ec-label">/ enlabs.com.br</span>
-</footer>
-
-<script>
-(function () {
-  'use strict';
-  var navToggle = document.querySelector('[data-nav-toggle]');
-  var navLinks  = document.querySelector('[data-nav-links]');
-  if (!navToggle || !navLinks) return;
-
-  var setMenuOpen = function (isOpen) {
-    navLinks.classList.toggle('is-open', isOpen);
-    navToggle.classList.toggle('is-open', isOpen);
-    navToggle.setAttribute('aria-expanded', String(isOpen));
-    document.body.style.overflow = isOpen ? 'hidden' : '';
-  };
-  navToggle.addEventListener('click', function () {
-    setMenuOpen(!navLinks.classList.contains('is-open'));
-  });
-  navLinks.addEventListener('click', function (e) {
-    if (e.target.tagName === 'A') setMenuOpen(false);
-  });
-  window.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape' && navLinks.classList.contains('is-open')) setMenuOpen(false);
-  });
-})();
-</script>
-
+<p><a href="nossos-servicos.html#render-3d">3D rendering</a></p>
 </body>
 </html>

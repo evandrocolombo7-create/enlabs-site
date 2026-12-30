@@ -150,6 +150,10 @@ button{font-family:inherit;}
 .ec-nav-links a:hover{color:var(--mist);border-bottom-color:var(--line-strong);}
 .ec-nav-links a.is-active{color:var(--mist);border-bottom-color:var(--ember);}
 .ec-nav-toggle{display:none;}
+@media (min-width:821px) and (max-width:1180px){
+  .ec-nav-links{gap:18px;}
+  .ec-nav-links a{letter-spacing:.06em;}
+}
 
 /* ---------- idioma ---------- */
 .ec-lang{
