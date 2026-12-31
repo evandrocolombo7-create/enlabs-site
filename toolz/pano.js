@@ -4,7 +4,7 @@
    <div data-pano data-a="vista.jpg" data-b="render.jpg" data-fallback="render.jpg"></div>
    Um canvas desenha as duas panorâmicas (equirretangulares 2:1) com a mesma câmera.
    À esquerda do divisor: A (vista do SketchUp). À direita: B (render).
-   Arrastar gira · roda/pinça dá zoom · setas do teclado giram · o divisor arrasta.
+   Arrastar gira · ctrl+roda/pinça dá zoom · setas do teclado giram · o divisor arrasta.
    As imagens precisam vir do mesmo domínio (no file:// local o navegador bloqueia o WebGL: mostra a imagem estática).
    ========================================================= */
 (function () {
@@ -161,7 +161,8 @@
     function up(e) { delete pointers[e.pointerId]; pinch = null; var ids = Object.keys(pointers); if (ids.length) last = pointers[ids[0]]; }
     c.addEventListener('pointerup', up);
     c.addEventListener('pointercancel', up);
-    c.addEventListener('wheel', function (e) { e.preventDefault(); stopAuto(); self.zoom(Math.exp(e.deltaY * 0.001)); }, { passive: false });
+    // só com ctrl (ou pinça no trackpad): a roda sozinha continua rolando a página
+    c.addEventListener('wheel', function (e) { if (!e.ctrlKey) return; e.preventDefault(); stopAuto(); self.zoom(Math.exp(e.deltaY * 0.001)); }, { passive: false });
     c.addEventListener('keydown', function (e) {
       var step = 0.08;
       if (e.key === 'ArrowLeft') self.yaw -= step;

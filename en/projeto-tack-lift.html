@@ -5,10 +5,22 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tack Lift — Archviz | enlabs CGI for Architecture and Real Estate Developments</title>
 <meta name="description" content="Full gallery of the Tack Lift project — archviz renders by enlabs CGI for Architecture and Real Estate Developments.">
+<link rel="canonical" href="https://enlabs.com.br/en/projeto-tack-lift.html">
+<link rel="alternate" hreflang="pt-BR" href="https://enlabs.com.br/projeto-tack-lift.html">
+<link rel="alternate" hreflang="en" href="https://enlabs.com.br/en/projeto-tack-lift.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="enlabs">
+<meta property="og:title" content="Tack Lift — Archviz | enlabs CGI for Architecture and Real Estate Developments">
+<meta property="og:description" content="Full gallery of the Tack Lift project — archviz renders by enlabs CGI for Architecture and Real Estate Developments.">
+<meta property="og:url" content="https://enlabs.com.br/en/projeto-tack-lift.html">
+<meta property="og:image" content="https://enlabs.com.br/assets/og/lift.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Syne:wght@400;500;700;800&display=swap">
-<link rel="stylesheet" href="../assets/css/enlabs.css?v=3">
+<link rel="stylesheet" href="../assets/css/enlabs.css?v=5">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
@@ -37,6 +49,7 @@
   <span class="is-current">EN</span>
 </div>
 
+<main>
 <header class="ec-page-header">
   <a class="ec-btn ec-back" href="nossos-servicos.html#render-3d">
     <svg width="14" height="12" viewBox="0 0 16 14" fill="none"><path d="M7 1L1 7L7 13M1 7H15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -50,9 +63,31 @@
 
 <div class="ec-grid" data-gallery></div>
 
+</main>
+
+<a class="ec-next" href="projeto-viver-mais.html">
+  <img src="../uploads/web/viver-mais/capa-1600.webp" srcset="../uploads/web/viver-mais/capa-900.webp 900w, ../uploads/web/viver-mais/capa-1600.webp 1600w" sizes="100vw" alt="" loading="lazy">
+  <span class="ec-next-text">
+    <span class="ec-label">Next project</span>
+    <span class="ec-title">Viver Mais</span>
+  </span>
+  <svg width="44" height="24" viewBox="0 0 22 12" fill="none" aria-hidden="true"><path d="M1 6H21M16 1L21 6L16 11" stroke="currentColor" stroke-width="1"/></svg>
+</a>
+
+<section class="ec-closing">
+  <h2 class="ec-title">Every project starts with a conversation.</h2>
+  <a class="ec-btn ec-btn--primary" href="https://wa.me/5514998564066?text=Hi%21%20I%20would%20like%20a%203D%20rendering%20quote%20for%20my%20project." target="_blank" rel="noopener noreferrer">Request quote</a>
+</section>
+
 <footer class="ec-footer">
   <span class="ec-hlockup"><span class="ec-wm">enlabs<i></i></span><span class="ec-hlockup-ds">architectural visualization lab</span></span>
-  <span class="ec-label">/ enlabs.com.br</span>
+  <nav class="ec-footer-links" aria-label="Footer">
+    <a href="nossos-servicos.html">Our services</a>
+    <a href="index.html#about">About</a>
+    <a href="index.html#contact">Contact</a>
+    <a href="https://instagram.com/art.evandrocolombo" target="_blank" rel="noopener noreferrer">Instagram</a>
+    <a href="https://wa.me/5514998564066" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+  </nav>
 </footer>
 
 <div class="ec-lightbox" data-lightbox>
@@ -66,125 +101,34 @@
     <svg width="14" height="24" viewBox="0 0 14 24" fill="none"><path d="M2 1L12 12L2 23" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
   </button>
   <figure class="ec-lightbox-figure">
-    <img class="ec-lightbox-img" data-lightbox-img src="" alt="">
+    <img class="ec-lightbox-img" data-lightbox-img alt="">
     <figcaption class="ec-lightbox-caption" data-lightbox-caption></figcaption>
   </figure>
   <div class="ec-lightbox-count" data-lightbox-count></div>
 </div>
 
 <script>
-(function () {
-  'use strict';
-
-  var IMAGES = [
-    { src: '../uploads/tack-lift/capa.jpg',           label: 'Tower' },
-    { src: '../uploads/tack-lift/portaria.jpg',       label: 'Reception' },
-    { src: '../uploads/tack-lift/piscina.jpg',        label: 'Pool' },
-    { src: '../uploads/tack-lift/giardino.jpg',       label: 'Giardino' },
-    { src: '../uploads/tack-lift/playground.jpg',     label: 'Playground' },
-    { src: '../uploads/tack-lift/quadra.jpg',         label: 'Sports Court' },
-    { src: '../uploads/tack-lift/fitness.jpg',        label: 'Fitness Room' },
-    { src: '../uploads/tack-lift/coworking.jpg',      label: 'Coworking' },
-    { src: '../uploads/tack-lift/market.jpg',         label: 'Market' },
-    { src: '../uploads/tack-lift/foodtruck.jpg',      label: 'Food Truck' },
-    { src: '../uploads/tack-lift/delivery.jpg',       label: 'Delivery Room' },
-    { src: '../uploads/tack-lift/churrasqueira.jpg',  label: 'BBQ Area' },
-    { src: '../uploads/tack-lift/beer-lounge.jpg',    label: 'Beer Lounge' },
-    { src: '../uploads/tack-lift/happy-hour.jpg',     label: 'Happy Hour' },
-    { src: '../uploads/tack-lift/festas.jpg',         label: 'Party Room' },
-    { src: '../uploads/tack-lift/brinquedoteca.jpg',  label: 'Playroom' },
-    { src: '../uploads/tack-lift/lavanderia.jpg',     label: 'Laundry Room' }
-  ];
-
-  var gallery = document.querySelector('[data-gallery]');
-  IMAGES.forEach(function (item, i) {
-    var fig = document.createElement('button');
-    fig.className = 'ec-grid-item';
-    fig.type = 'button';
-    fig.setAttribute('data-index', String(i));
-    fig.setAttribute('aria-label', 'Open image: ' + item.label);
-    fig.innerHTML =
-      '<img src="' + item.src + '" alt="Tack Lift — ' + item.label + '" loading="lazy">' +
-      '<span class="ec-grid-label">' + item.label + '</span>';
-    gallery.appendChild(fig);
-  });
-
-  var lightbox     = document.querySelector('[data-lightbox]');
-  var lightboxImg   = document.querySelector('[data-lightbox-img]');
-  var lightboxCap   = document.querySelector('[data-lightbox-caption]');
-  var lightboxCount = document.querySelector('[data-lightbox-count]');
-  var current = 0;
-
-  function openLightbox(index) {
-    current = index;
-    render();
-    lightbox.classList.add('is-open');
-    document.body.style.overflow = 'hidden';
-  }
-
-  function closeLightbox() {
-    lightbox.classList.remove('is-open');
-    document.body.style.overflow = '';
-  }
-
-  function pad(n) { return n < 10 ? '0' + n : String(n); }
-
-  function render() {
-    var item = IMAGES[current];
-    lightboxImg.src = item.src;
-    lightboxImg.alt = 'Tack Lift — ' + item.label;
-    lightboxCap.textContent = item.label;
-    lightboxCount.textContent = pad(current + 1) + ' / ' + pad(IMAGES.length);
-  }
-
-  function step(delta) {
-    current = (current + delta + IMAGES.length) % IMAGES.length;
-    render();
-  }
-
-  gallery.addEventListener('click', function (e) {
-    var btn = e.target.closest('[data-index]');
-    if (!btn) return;
-    openLightbox(Number(btn.getAttribute('data-index')));
-  });
-
-  document.querySelector('[data-lightbox-close]').addEventListener('click', closeLightbox);
-  document.querySelector('[data-lightbox-prev]').addEventListener('click', function () { step(-1); });
-  document.querySelector('[data-lightbox-next]').addEventListener('click', function () { step(1); });
-
-  lightbox.addEventListener('click', function (e) {
-    if (e.target === lightbox) closeLightbox();
-  });
-
-  window.addEventListener('keydown', function (e) {
-    if (!lightbox.classList.contains('is-open')) return;
-    if (e.key === 'Escape') closeLightbox();
-    else if (e.key === 'ArrowLeft') step(-1);
-    else if (e.key === 'ArrowRight') step(1);
-  });
-
-  /* ---------- mobile hamburger menu ---------- */
-  var navToggle = document.querySelector('[data-nav-toggle]');
-  var navLinks  = document.querySelector('[data-nav-links]');
-  if (navToggle && navLinks) {
-    var setMenuOpen = function (isOpen) {
-      navLinks.classList.toggle('is-open', isOpen);
-      navToggle.classList.toggle('is-open', isOpen);
-      navToggle.setAttribute('aria-expanded', String(isOpen));
-      document.body.style.overflow = isOpen ? 'hidden' : '';
-    };
-    navToggle.addEventListener('click', function () {
-      setMenuOpen(!navLinks.classList.contains('is-open'));
-    });
-    navLinks.addEventListener('click', function (e) {
-      if (e.target.tagName === 'A') setMenuOpen(false);
-    });
-    window.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && navLinks.classList.contains('is-open')) setMenuOpen(false);
-    });
-  }
-})();
+window.PROJETO = { nome: 'Tack Lift', imagens: [
+    { src: '../uploads/tack-lift/capa.jpg', r: 1.777,           label: 'Tower' },
+    { src: '../uploads/tack-lift/portaria.jpg', r: 1.777,       label: 'Reception' },
+    { src: '../uploads/tack-lift/piscina.jpg', r: 1.777,        label: 'Pool' },
+    { src: '../uploads/tack-lift/giardino.jpg', r: 0.800,       label: 'Giardino' },
+    { src: '../uploads/tack-lift/playground.jpg', r: 1.777,     label: 'Playground' },
+    { src: '../uploads/tack-lift/quadra.jpg', r: 1.777,         label: 'Sports Court' },
+    { src: '../uploads/tack-lift/fitness.jpg', r: 1.777,        label: 'Fitness Room' },
+    { src: '../uploads/tack-lift/coworking.jpg', r: 1.301,      label: 'Coworking' },
+    { src: '../uploads/tack-lift/market.jpg', r: 1.333,         label: 'Market' },
+    { src: '../uploads/tack-lift/foodtruck.jpg', r: 1.777,      label: 'Food Truck' },
+    { src: '../uploads/tack-lift/delivery.jpg', r: 1.333,       label: 'Delivery Room' },
+    { src: '../uploads/tack-lift/churrasqueira.jpg', r: 1.777,  label: 'BBQ Area' },
+    { src: '../uploads/tack-lift/beer-lounge.jpg', r: 1.777,    label: 'Beer Lounge' },
+    { src: '../uploads/tack-lift/happy-hour.jpg', r: 1.777,     label: 'Happy Hour' },
+    { src: '../uploads/tack-lift/festas.jpg', r: 1.777,         label: 'Party Room' },
+    { src: '../uploads/tack-lift/brinquedoteca.jpg', r: 1.777,  label: 'Playroom' },
+    { src: '../uploads/tack-lift/lavanderia.jpg', r: 0.900,     label: 'Laundry Room' }
+  ] };
 </script>
+<script src="../assets/js/projeto.js?v=1"></script>
 
 </body>
 </html>

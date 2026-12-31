@@ -62,7 +62,7 @@
   }
 
   function fail(el) {
-    el.innerHTML = '<p class="tz-plans-error">Não foi possível carregar os preços agora. Atualize a página.</p>';
+    el.innerHTML = '<p class="tz-plans-error">Não foi possível carregar os preços agora. <button type="button" class="tz-retry" onclick="location.reload()">Tentar de novo</button></p>';
   }
 
   var monthlyEl = document.querySelector('[data-plans-monthly]');

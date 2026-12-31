@@ -5,10 +5,22 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tack Nexus — Archviz | enlabs CGI para Arquitetura e Empreendimentos</title>
 <meta name="description" content="Galeria completa do projeto Tack Nexus — renders de archviz pelo enlabs CGI para Arquitetura e Empreendimentos.">
+<link rel="canonical" href="https://enlabs.com.br/projeto-tack-nexus.html">
+<link rel="alternate" hreflang="pt-BR" href="https://enlabs.com.br/projeto-tack-nexus.html">
+<link rel="alternate" hreflang="en" href="https://enlabs.com.br/en/projeto-tack-nexus.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="enlabs">
+<meta property="og:title" content="Tack Nexus — Archviz | enlabs CGI para Arquitetura e Empreendimentos">
+<meta property="og:description" content="Galeria completa do projeto Tack Nexus — renders de archviz pelo enlabs CGI para Arquitetura e Empreendimentos.">
+<meta property="og:url" content="https://enlabs.com.br/projeto-tack-nexus.html">
+<meta property="og:image" content="https://enlabs.com.br/assets/og/nexus.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Syne:wght@400;500;700;800&display=swap">
-<link rel="stylesheet" href="assets/css/enlabs.css?v=3">
+<link rel="stylesheet" href="assets/css/enlabs.css?v=5">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
@@ -37,6 +49,7 @@
   <a href="en/projeto-tack-nexus.html">EN</a>
 </div>
 
+<main>
 <header class="ec-page-header">
   <a class="ec-btn ec-back" href="nossos-servicos.html#render-3d">
     <svg width="14" height="12" viewBox="0 0 16 14" fill="none"><path d="M7 1L1 7L7 13M1 7H15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -50,9 +63,31 @@
 
 <div class="ec-grid" data-gallery></div>
 
+</main>
+
+<a class="ec-next" href="projeto-tack-lift.html">
+  <img src="uploads/web/tack-lift/capa-1600.webp" srcset="uploads/web/tack-lift/capa-900.webp 900w, uploads/web/tack-lift/capa-1600.webp 1600w" sizes="100vw" alt="" loading="lazy">
+  <span class="ec-next-text">
+    <span class="ec-label">Próximo projeto</span>
+    <span class="ec-title">Tack Lift</span>
+  </span>
+  <svg width="44" height="24" viewBox="0 0 22 12" fill="none" aria-hidden="true"><path d="M1 6H21M16 1L21 6L16 11" stroke="currentColor" stroke-width="1"/></svg>
+</a>
+
+<section class="ec-closing">
+  <h2 class="ec-title">Todo projeto começa com uma conversa.</h2>
+  <a class="ec-btn ec-btn--primary" href="https://wa.me/5514998564066?text=Ol%C3%A1%21%20Quero%20um%20or%C3%A7amento%20de%20render%203D%20para%20o%20meu%20projeto." target="_blank" rel="noopener noreferrer">Pedir orçamento</a>
+</section>
+
 <footer class="ec-footer">
   <span class="ec-hlockup"><span class="ec-wm">enlabs<i></i></span><span class="ec-hlockup-ds">architectural visualization lab</span></span>
-  <span class="ec-label">/ enlabs.com.br</span>
+  <nav class="ec-footer-links" aria-label="Rodapé">
+    <a href="nossos-servicos.html">Nossos serviços</a>
+    <a href="index.html#sobre">Sobre</a>
+    <a href="index.html#contato">Contato</a>
+    <a href="https://instagram.com/art.evandrocolombo" target="_blank" rel="noopener noreferrer">Instagram</a>
+    <a href="https://wa.me/5514998564066" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+  </nav>
 </footer>
 
 <div class="ec-lightbox" data-lightbox>
@@ -66,135 +101,44 @@
     <svg width="14" height="24" viewBox="0 0 14 24" fill="none"><path d="M2 1L12 12L2 23" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
   </button>
   <figure class="ec-lightbox-figure">
-    <img class="ec-lightbox-img" data-lightbox-img src="" alt="">
+    <img class="ec-lightbox-img" data-lightbox-img alt="">
     <figcaption class="ec-lightbox-caption" data-lightbox-caption></figcaption>
   </figure>
   <div class="ec-lightbox-count" data-lightbox-count></div>
 </div>
 
 <script>
-(function () {
-  'use strict';
-
-  var IMAGES = [
-    { src: 'uploads/TACK-NEXUS-FACHADA.jpg',           label: 'Fachada' },
-    { src: 'uploads/tack-nexus/fachada-vertical.jpg', label: 'Fachada Vertical' },
-    { src: 'uploads/tack-nexus/fachada-dia.jpg',       label: 'Fachada Dia' },
-    { src: 'uploads/tack-nexus/fachada-crop.jpg',      label: 'Fachada (detalhe)' },
-    { src: 'uploads/tack-nexus/piscina.jpg',           label: 'Piscina' },
-    { src: 'uploads/tack-nexus/crop-piscina.jpg',      label: 'Piscina (detalhe)' },
-    { src: 'uploads/tack-nexus/lazer.jpg',             label: 'Lazer' },
-    { src: 'uploads/tack-nexus/giardino.jpg',          label: 'Giardino' },
-    { src: 'uploads/tack-nexus/playground.jpg',        label: 'Playground' },
-    { src: 'uploads/tack-nexus/quadra.jpg',            label: 'Quadra' },
-    { src: 'uploads/tack-nexus/picnic.jpg',             label: 'Picnic' },
-    { src: 'uploads/tack-nexus/churrasqueira.jpg',      label: 'Churrasqueira' },
-    { src: 'uploads/tack-nexus/beer-lounge.jpg',        label: 'Beer Lounge' },
-    { src: 'uploads/tack-nexus/sports-bar.jpg',         label: 'Sports Bar' },
-    { src: 'uploads/tack-nexus/pet-place.jpg',          label: 'Pet Place' },
-    { src: 'uploads/tack-nexus/bikeshare.jpg',          label: 'Bikeshare' },
-    { src: 'uploads/tack-nexus/portaria.jpg',           label: 'Portaria' },
-    { src: 'uploads/tack-nexus/coworking.jpg',          label: 'Coworking' },
-    { src: 'uploads/tack-nexus/living.jpg',             label: 'Living' },
-    { src: 'uploads/tack-nexus/mercado.jpg',            label: 'Mercado' },
-    { src: 'uploads/tack-nexus/delivery.jpg',           label: 'Delivery' },
-    { src: 'uploads/tack-nexus/fitness.jpg',            label: 'Fitness' },
-    { src: 'uploads/tack-nexus/brinquedoteca.jpg',      label: 'Brinquedoteca' },
-    { src: 'uploads/tack-nexus/lavanderia.jpg',         label: 'Lavanderia' },
-    { src: 'uploads/tack-nexus/festas.jpg',             label: 'Festas' },
-    { src: 'uploads/tack-nexus/dormitorio.jpg',         label: 'Dormitório' },
-    { src: 'uploads/tack-nexus/suite.jpg',              label: 'Suíte' }
-  ];
-
-  var gallery = document.querySelector('[data-gallery]');
-  IMAGES.forEach(function (item, i) {
-    var fig = document.createElement('button');
-    fig.className = 'ec-grid-item';
-    fig.type = 'button';
-    fig.setAttribute('data-index', String(i));
-    fig.setAttribute('aria-label', 'Abrir imagem: ' + item.label);
-    fig.innerHTML =
-      '<img src="' + item.src + '" alt="Tack Nexus — ' + item.label + '" loading="lazy">' +
-      '<span class="ec-grid-label">' + item.label + '</span>';
-    gallery.appendChild(fig);
-  });
-
-  var lightbox     = document.querySelector('[data-lightbox]');
-  var lightboxImg   = document.querySelector('[data-lightbox-img]');
-  var lightboxCap   = document.querySelector('[data-lightbox-caption]');
-  var lightboxCount = document.querySelector('[data-lightbox-count]');
-  var current = 0;
-
-  function openLightbox(index) {
-    current = index;
-    render();
-    lightbox.classList.add('is-open');
-    document.body.style.overflow = 'hidden';
-  }
-
-  function closeLightbox() {
-    lightbox.classList.remove('is-open');
-    document.body.style.overflow = '';
-  }
-
-  function pad(n) { return n < 10 ? '0' + n : String(n); }
-
-  function render() {
-    var item = IMAGES[current];
-    lightboxImg.src = item.src;
-    lightboxImg.alt = 'Tack Nexus — ' + item.label;
-    lightboxCap.textContent = item.label;
-    lightboxCount.textContent = pad(current + 1) + ' / ' + pad(IMAGES.length);
-  }
-
-  function step(delta) {
-    current = (current + delta + IMAGES.length) % IMAGES.length;
-    render();
-  }
-
-  gallery.addEventListener('click', function (e) {
-    var btn = e.target.closest('[data-index]');
-    if (!btn) return;
-    openLightbox(Number(btn.getAttribute('data-index')));
-  });
-
-  document.querySelector('[data-lightbox-close]').addEventListener('click', closeLightbox);
-  document.querySelector('[data-lightbox-prev]').addEventListener('click', function () { step(-1); });
-  document.querySelector('[data-lightbox-next]').addEventListener('click', function () { step(1); });
-
-  lightbox.addEventListener('click', function (e) {
-    if (e.target === lightbox) closeLightbox();
-  });
-
-  window.addEventListener('keydown', function (e) {
-    if (!lightbox.classList.contains('is-open')) return;
-    if (e.key === 'Escape') closeLightbox();
-    else if (e.key === 'ArrowLeft') step(-1);
-    else if (e.key === 'ArrowRight') step(1);
-  });
-
-  /* ---------- mobile hamburger menu ---------- */
-  var navToggle = document.querySelector('[data-nav-toggle]');
-  var navLinks  = document.querySelector('[data-nav-links]');
-  if (navToggle && navLinks) {
-    var setMenuOpen = function (isOpen) {
-      navLinks.classList.toggle('is-open', isOpen);
-      navToggle.classList.toggle('is-open', isOpen);
-      navToggle.setAttribute('aria-expanded', String(isOpen));
-      document.body.style.overflow = isOpen ? 'hidden' : '';
-    };
-    navToggle.addEventListener('click', function () {
-      setMenuOpen(!navLinks.classList.contains('is-open'));
-    });
-    navLinks.addEventListener('click', function (e) {
-      if (e.target.tagName === 'A') setMenuOpen(false);
-    });
-    window.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && navLinks.classList.contains('is-open')) setMenuOpen(false);
-    });
-  }
-})();
+window.PROJETO = { nome: 'Tack Nexus', imagens: [
+    { src: 'uploads/TACK-NEXUS-FACHADA.jpg', r: 1.777,           label: 'Fachada' },
+    { src: 'uploads/tack-nexus/fachada-vertical.jpg', r: 0.800, label: 'Fachada Vertical' },
+    { src: 'uploads/tack-nexus/fachada-dia.jpg', r: 1.000,       label: 'Fachada Dia' },
+    { src: 'uploads/tack-nexus/fachada-crop.jpg', r: 1.000,      label: 'Fachada (detalhe)' },
+    { src: 'uploads/tack-nexus/piscina.jpg', r: 1.777,           label: 'Piscina' },
+    { src: 'uploads/tack-nexus/crop-piscina.jpg', r: 1.000,      label: 'Piscina (detalhe)' },
+    { src: 'uploads/tack-nexus/lazer.jpg', r: 0.700,             label: 'Lazer' },
+    { src: 'uploads/tack-nexus/giardino.jpg', r: 1.777,          label: 'Giardino' },
+    { src: 'uploads/tack-nexus/playground.jpg', r: 1.777,        label: 'Playground' },
+    { src: 'uploads/tack-nexus/quadra.jpg', r: 1.777,            label: 'Quadra' },
+    { src: 'uploads/tack-nexus/picnic.jpg', r: 1.777,             label: 'Picnic' },
+    { src: 'uploads/tack-nexus/churrasqueira.jpg', r: 1.777,      label: 'Churrasqueira' },
+    { src: 'uploads/tack-nexus/beer-lounge.jpg', r: 1.777,        label: 'Beer Lounge' },
+    { src: 'uploads/tack-nexus/sports-bar.jpg', r: 1.849,         label: 'Sports Bar' },
+    { src: 'uploads/tack-nexus/pet-place.jpg', r: 0.800,          label: 'Pet Place' },
+    { src: 'uploads/tack-nexus/bikeshare.jpg', r: 1.499,          label: 'Bikeshare' },
+    { src: 'uploads/tack-nexus/portaria.jpg', r: 1.777,           label: 'Portaria' },
+    { src: 'uploads/tack-nexus/coworking.jpg', r: 1.777,          label: 'Coworking' },
+    { src: 'uploads/tack-nexus/living.jpg', r: 1.777,             label: 'Living' },
+    { src: 'uploads/tack-nexus/mercado.jpg', r: 1.300,            label: 'Mercado' },
+    { src: 'uploads/tack-nexus/delivery.jpg', r: 1.300,           label: 'Delivery' },
+    { src: 'uploads/tack-nexus/fitness.jpg', r: 1.777,            label: 'Fitness' },
+    { src: 'uploads/tack-nexus/brinquedoteca.jpg', r: 1.500,      label: 'Brinquedoteca' },
+    { src: 'uploads/tack-nexus/lavanderia.jpg', r: 0.800,         label: 'Lavanderia' },
+    { src: 'uploads/tack-nexus/festas.jpg', r: 1.777,             label: 'Festas' },
+    { src: 'uploads/tack-nexus/dormitorio.jpg', r: 0.900,         label: 'Dormitório' },
+    { src: 'uploads/tack-nexus/suite.jpg', r: 1.333,              label: 'Suíte' }
+  ] };
 </script>
+<script src="assets/js/projeto.js?v=1"></script>
 
 </body>
 </html>

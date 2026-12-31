@@ -5,11 +5,23 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>enlabs CGI para Arquitetura e Empreendimentos</title>
 <meta name="description" content="Portfólio do enlabs CGI para Arquitetura e Empreendimentos, estúdio de visualização arquitetônica (archviz).">
+<link rel="canonical" href="https://enlabs.com.br/">
+<link rel="alternate" hreflang="pt-BR" href="https://enlabs.com.br/">
+<link rel="alternate" hreflang="en" href="https://enlabs.com.br/en/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="enlabs">
+<meta property="og:title" content="enlabs CGI para Arquitetura e Empreendimentos">
+<meta property="og:description" content="Portfólio do enlabs CGI para Arquitetura e Empreendimentos, estúdio de visualização arquitetônica (archviz).">
+<meta property="og:url" content="https://enlabs.com.br/">
+<meta property="og:image" content="https://enlabs.com.br/assets/og/home.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Syne:wght@400;500;700;800&display=swap">
-<link rel="stylesheet" href="assets/css/enlabs.css?v=3">
-<link rel="stylesheet" href="assets/css/home.css?v=3">
+<link rel="stylesheet" href="assets/css/enlabs.css?v=5">
+<link rel="stylesheet" href="assets/css/home.css?v=5">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
@@ -40,7 +52,7 @@
     <a href="en/index.html">EN</a>
   </div>
 
-  <div class="ec-stage">
+  <main class="ec-stage">
     <div id="nossos-servicos" class="ec-anchor ec-anchor--services"></div>
     <div id="sobre" class="ec-anchor ec-anchor--about"></div>
     <div id="contato" class="ec-anchor ec-anchor--contact"></div>
@@ -49,9 +61,9 @@
 
       <!-- hero: slideshow + logo -->
       <div class="ec-hero" data-hero>
-        <img class="ec-slide is-active" src="uploads/TACK-NEXUS-FACHADA.jpg" alt="Fachada — projeto residencial">
-        <img class="ec-slide" src="uploads/EL-TORRE01-FACHADA%20BASE.jpg" alt="Fachada — torre em concreto e vegetação">
-        <img class="ec-slide" src="uploads/replicate-prediction-0qsf81y7nnrn80cwwevswjmxvm%20copiar.jpg" alt="Interior — sala integrada com piscina">
+        <img class="ec-slide is-active" src="uploads/web/tack-nexus-fachada-1600.webp" srcset="uploads/web/tack-nexus-fachada-900.webp 900w, uploads/web/tack-nexus-fachada-1600.webp 1600w" sizes="(max-width:820px) 60vh, 100vw" alt="Fachada — projeto residencial" width="2200" height="1238">
+        <img class="ec-slide" src="uploads/web/el-torre01-fachada-base-1600.webp" srcset="uploads/web/el-torre01-fachada-base-900.webp 900w, uploads/web/el-torre01-fachada-base-1600.webp 1600w" sizes="(max-width:820px) 60vh, 100vw" alt="Fachada — torre em concreto e vegetação" width="2200" height="2200">
+        <img class="ec-slide" src="uploads/web/replicate-prediction-0qsf81y7nnrn80cwwevswjmxvm-copiar-1600.webp" srcset="uploads/web/replicate-prediction-0qsf81y7nnrn80cwwevswjmxvm-copiar-900.webp 900w, uploads/web/replicate-prediction-0qsf81y7nnrn80cwwevswjmxvm-copiar-1600.webp 1600w" sizes="(max-width:820px) 60vh, 100vw" alt="Interior — sala integrada com piscina" width="2200" height="1238">
 
         <div class="ec-hero-scrim"></div>
 
@@ -75,13 +87,17 @@
 
       <!-- nossos-servicos -->
       <div class="ec-overlay ec-overlay--services" data-services-overlay>
+        <div class="ec-svc-stage">
+          <div class="ec-svc-shot is-on"><img src="uploads/web/replicate-prediction-0qsf81y7nnrn80cwwevswjmxvm-copiar-1600.webp" srcset="uploads/web/replicate-prediction-0qsf81y7nnrn80cwwevswjmxvm-copiar-900.webp 900w, uploads/web/replicate-prediction-0qsf81y7nnrn80cwwevswjmxvm-copiar-1600.webp 1600w" sizes="(max-width:820px) 100vw, 50vw" alt="Interior com varanda e cozinha integradas" width="2200" height="1238"></div>
+          <div class="ec-svc-shot ec-svc-shot--zoom"><img src="uploads/web/viver-mais/implantacao-1600.webp" srcset="uploads/web/viver-mais/implantacao-900.webp 900w, uploads/web/viver-mais/implantacao-1600.webp 1600w" sizes="(max-width:820px) 100vw, 50vw" alt="Implantação de condomínio vista de cima" width="2200" height="1238"></div>
+          <div class="ec-svc-shot ec-svc-shot--split"><img src="toolz/img/fachada-perspectiva-render.jpg" alt="Render da casa gerado pelo IA Render Lab"><img class="ec-svc-shot-top" src="toolz/img/fachada-perspectiva-vista.jpg" alt=""></div>
+        </div>
         <div class="ec-overlay-inner" data-services-text>
           <div class="ec-overlay-head">
-            <span class="ec-idx">/ 01 — O que fazemos</span>
-            <span class="ec-title">Nossos serviços</span>
+            <h2 class="ec-title">Nossos serviços</h2>
           </div>
           <div class="ec-svc-rows">
-            <a class="ec-svc-row" href="nossos-servicos.html#render-3d">
+            <a class="ec-svc-row is-on" href="nossos-servicos.html#render-3d">
               <span class="ec-svc-name">Render 3D</span>
               <span class="ec-svc-desc">O projeto visto antes de existir.<span class="ec-label">Imagens · Vídeos · Tour 360° · Realidade virtual · Plantas humanizadas</span></span>
               <svg width="22" height="12" viewBox="0 0 22 12" fill="none" aria-hidden="true"><path d="M1 6H21M16 1L21 6L16 11" stroke="currentColor" stroke-width="1.5"/></svg>
@@ -102,20 +118,18 @@
 
       <!-- sobre -->
       <div class="ec-overlay ec-overlay--about" data-sobre-overlay>
-        <img class="ec-overlay-img" src="uploads/IMAGEM%20PERFIL.jpg" alt="Retrato de Evandro Colombo em galeria de arcos de concreto">
+        <img class="ec-overlay-img" src="uploads/web/imagem-perfil-1600.webp" srcset="uploads/web/imagem-perfil-900.webp 900w, uploads/web/imagem-perfil-1600.webp 1600w" sizes="(max-width:820px) 100vw, 50vw" alt="Retrato de Evandro Colombo em galeria de arcos de concreto" width="2200" height="1467">
         <div class="ec-overlay-scrim"></div>
         <div class="ec-overlay-inner" data-sobre-text>
           <div class="ec-overlay-head">
-            <span class="ec-idx">/ 02 — Estúdio</span>
-            <span class="ec-title">Sobre</span>
+            <h2 class="ec-title">Sobre</h2>
           </div>
-          <h2 class="ec-about-body">A enlabs CGI para Arquitetura e Empreendimentos é um estúdio de visualização arquitetônica que trabalha na fronteira entre o projeto e a imagem.
-
-Fundado por Evandro Colombo, arquiteto e artista 3D formado em Arquitetura e Urbanismo pela UNIMAR, o estúdio nasceu de uma trajetória que passou pelo projeto executivo, pelo canteiro de obras e pelo BIM antes de chegar à visualização. Essa bagagem define o jeito de trabalhar da enlabs: todo projeto começa pela leitura da própria arquitetura, suas plantas, proporções e intenções, não apenas da geometria a ser renderizada. É ela também que sustenta a consultoria em BIM e IA e as ferramentas que o estúdio desenvolve, reunidas no enlabs toolz.
-
-O estúdio atua em parceria com arquitetos, incorporadoras e clientes da indústria, traduzindo projetos em imagens e animações construídas sobre forma, luz, atmosfera e conceito. Mais do que entrega técnica, cada visualização é tratada como uma peça com presença, que permite explorar, sentir e comunicar um projeto antes que ele exista.
-
-Na enlabs, a visualização é entendida como parte do processo de projeto, uma forma de fazer as pessoas perceberem a arquitetura através da intenção por trás dela.</h2>
+          <div class="ec-about-body">
+            <p>A enlabs CGI para Arquitetura e Empreendimentos é um estúdio de visualização arquitetônica que trabalha na fronteira entre o projeto e a imagem.</p>
+            <p>Fundado por Evandro Colombo, arquiteto e artista 3D formado em Arquitetura e Urbanismo pela UNIMAR, o estúdio nasceu de uma trajetória que passou pelo projeto executivo, pelo canteiro de obras e pelo BIM antes de chegar à visualização. Essa bagagem define o jeito de trabalhar da enlabs: todo projeto começa pela leitura da própria arquitetura, suas plantas, proporções e intenções, não apenas da geometria a ser renderizada. É ela também que sustenta a consultoria em BIM e IA e as ferramentas que o estúdio desenvolve, reunidas no enlabs toolz.</p>
+            <p>O estúdio atua em parceria com arquitetos, incorporadoras e clientes da indústria, traduzindo projetos em imagens e animações construídas sobre forma, luz, atmosfera e conceito. Mais do que entrega técnica, cada visualização é tratada como uma peça com presença, que permite explorar, sentir e comunicar um projeto antes que ele exista.</p>
+            <p>Na enlabs, a visualização é entendida como parte do processo de projeto, uma forma de fazer as pessoas perceberem a arquitetura através da intenção por trás dela.</p>
+          </div>
         </div>
       </div>
 
@@ -123,10 +137,9 @@ Na enlabs, a visualização é entendida como parte do processo de projeto, uma 
       <div class="ec-overlay ec-overlay--contact" data-contato-overlay>
         <div class="ec-overlay-inner" data-contato-text>
           <div class="ec-overlay-head">
-            <span class="ec-idx">/ 03 — Contato</span>
-            <span class="ec-title">Entre em contato</span>
+            <h2 class="ec-title">Entre em contato</h2>
           </div>
-          <h2 class="ec-contact-body">Todo projeto começa com uma conversa. Imagem, consultoria ou ferramenta: conte o que o seu projeto precisa.</h2>
+          <p class="ec-contact-body">Todo projeto começa com uma conversa. Imagem, consultoria ou ferramenta: conte o que o seu projeto precisa.</p>
           <a class="ec-btn ec-btn--primary ec-contact-cta" href="https://wa.me/5514998564066" target="_blank" rel="noopener noreferrer">Iniciar projeto</a>
           <div class="ec-socials">
             <a href="https://instagram.com/art.evandrocolombo" target="_blank" rel="noopener noreferrer">Instagram</a>
@@ -138,7 +151,7 @@ Na enlabs, a visualização é entendida como parte do processo de projeto, uma 
       </div>
 
     </div>
-  </div>
+  </main>
 
 </div>
 
@@ -170,6 +183,26 @@ Na enlabs, a visualização é entendida como parte do processo de projeto, uma 
     slides[activeIndex].classList.add('is-active');
   }, reducedMotion ? 6000 : 5500);
 
+  /* ---------- serviços: cada linha revela a sua imagem ---------- */
+  var svcRows  = Array.prototype.slice.call(document.querySelectorAll('.ec-svc-row'));
+  var svcShots = Array.prototype.slice.call(document.querySelectorAll('.ec-svc-shot'));
+  var svcOn = 0;
+  function showService(i) {
+    if (i === svcOn) return;
+    svcShots.forEach(function (el, n) {
+      el.classList.toggle('is-prev', n === svcOn);
+      el.classList.toggle('is-on', n === i);
+    });
+    svcRows.forEach(function (el, n) { el.classList.toggle('is-on', n === i); });
+    svcOn = i;
+  }
+  svcRows.forEach(function (row, i) {
+    row.addEventListener('mouseenter', function () { showService(i); });
+    row.addEventListener('focus', function () { showService(i); });
+  });
+
+  var noHover = window.matchMedia && !window.matchMedia('(hover: hover)').matches;
+
   /* ---------- scroll-driven cross-fades ---------- */
   function updateScrollFade() {
     var vh = window.innerHeight || 1;
@@ -178,6 +211,9 @@ Na enlabs, a visualização é entendida como parte do processo de projeto, uma 
     var tp0 = clamp01((window.scrollY - vh * 0.5) / (vh * 0.6));
     var tp1 = clamp01((window.scrollY - vh * 2.1) / (vh * 0.6));
     var tp2 = clamp01((window.scrollY - vh * 3.9) / (vh * 0.6));
+
+    // sem mouse não há hover: a própria rolagem passa pelos três serviços
+    if (noHover) showService(Math.min(2, Math.floor(clamp01((window.scrollY - vh * 1.1) / vh) * 3)));
 
     if (reducedMotion) {
       var showLogo = progress < 0.5;
