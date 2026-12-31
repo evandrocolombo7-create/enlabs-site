@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Minha conta — IA Render Lab · enlabs</title>
 <meta name="robots" content="noindex">
-<script src="/toolz/vendas.js?v=1"></script>
+<script src="/toolz/vendas.js?v=2"></script>
 <script>if (!VENDAS_ABERTAS) location.replace('/planos');</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Syne:wght@400;500;700;800&display=swap">
 <link rel="stylesheet" href="/assets/css/enlabs.css?v=5">
-<link rel="stylesheet" href="/toolz/toolz.css?v=11">
-<link rel="stylesheet" href="/toolz/conta.css?v=2">
+<link rel="stylesheet" href="/toolz/toolz.css?v=13">
+<link rel="stylesheet" href="/toolz/conta.css?v=3">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#0B0A10">
@@ -133,11 +133,9 @@
         <form class="ct-box ct-form ct-form--inline" id="comprar" data-form="comprar" novalidate>
           <div class="ct-box-head"><span class="ec-label">Comprar moedas avulsas</span></div>
           <p class="ct-sub-line">Pix ou cartão. Não expiram e somam com as do plano.</p>
-          <label class="ct-field"><span class="ec-label">Quantidade · 1 a 500</span>
-            <input type="number" name="quantity" min="1" max="500" step="1" value="10" inputmode="numeric" required></label>
-          <p class="ct-sub-line" data-buy-total></p>
+          <div class="ct-packs" role="radiogroup" aria-label="Pacote de moedas" data-packs></div>
           <p class="ct-msg" data-msg role="alert"></p>
-          <button class="ec-btn ec-btn--primary" type="submit">Comprar moedas</button>
+          <button class="ec-btn ec-btn--primary" type="submit">Comprar pacote</button>
         </form>
       </div>
 
@@ -220,6 +218,6 @@
   <span class="tz-log">pagamento processado pelo Mercado Pago · <a href="/termos">termos e privacidade</a> · <a href="https://wa.me/5514998564066" target="_blank" rel="noopener noreferrer">suporte</a></span>
 </footer>
 
-<script src="/toolz/conta.js?v=1"></script>
+<script src="/toolz/conta.js?v=2"></script>
 </body>
 </html>

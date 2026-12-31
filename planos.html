@@ -6,7 +6,7 @@
 <title>Planos e moedas — IA Render Lab · enlabs</title>
 <meta name="description" content="Planos mensais e moedas avulsas do IA Render Lab, o plugin de render com IA para SketchUp. Cada imagem custa moedas conforme a resolução.">
 <meta property="og:title" content="Planos e moedas — IA Render Lab">
-<meta property="og:description" content="Plano mensal no cartão ou moedas avulsas com Pix e cartão. 1K = 1 moeda, 2K = 2, 4K = 4.">
+<meta property="og:description" content="Plano mensal no cartão ou moedas avulsas com Pix e cartão. 1K = 1 moeda, 2K = 2, 4K = 3, 360° = 3.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://enlabs.com.br/planos">
 <meta property="og:image" content="https://enlabs.com.br/toolz/img/og.jpg">
@@ -14,8 +14,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Syne:wght@400;500;700;800&display=swap">
 <link rel="stylesheet" href="assets/css/enlabs.css?v=5">
-<link rel="stylesheet" href="toolz/toolz.css?v=11">
-<script src="toolz/vendas.js?v=1"></script>
+<link rel="stylesheet" href="toolz/toolz.css?v=13">
+<script src="toolz/vendas.js?v=2"></script>
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
@@ -56,25 +56,26 @@
       <a class="ec-btn ec-btn--primary" data-aviso target="_blank" rel="noopener noreferrer" href="#">Quero ser avisado</a>
     </div>
 
-    <div class="tz-sub-head"><span class="ec-label">/ planos mensais</span></div>
+    <div class="tz-sub-head"><h3>Planos mensais</h3><p>No cartão, todo mês. A sobra do mês zera.</p></div>
     <div class="tz-plans" data-plans-monthly>
       <p class="tz-plans-loading tz-log">carregando preços…</p>
     </div>
 
-    <div class="tz-sub-head"><span class="ec-label">/ moedas avulsas</span></div>
-    <div class="tz-plans tz-plans--single" data-plan-coin></div>
+    <div class="tz-sub-head"><h3>Pacotes de moedas avulsas</h3><p>Pix ou cartão, sem mensalidade. Não expiram.</p></div>
+    <div class="tz-plans" data-plans-packs></div>
   </section>
 
   <!-- custo -->
   <section class="tz-section tz-wrap">
     <div class="tz-section-head">
-      <h2 class="ec-title">Moedas por resolução.</h2>
+      <h2 class="ec-title">Moedas por render.</h2>
       <p class="tz-lede">Cada render gasta moedas conforme a resolução. A Textura IA custa o mesmo que um render.</p>
     </div>
     <ul class="tz-scale">
       <li><span class="tz-scale-res">1K</span><span class="tz-scale-units" aria-hidden="true"><i></i></span><strong>1 moeda</strong><span class="tz-scale-use">Estudos, aprovação rápida, WhatsApp.</span></li>
       <li><span class="tz-scale-res">2K</span><span class="tz-scale-units" aria-hidden="true"><i></i><i></i></span><strong>2 moedas</strong><span class="tz-scale-use">Apresentação ao cliente.</span></li>
-      <li><span class="tz-scale-res">4K</span><span class="tz-scale-units" aria-hidden="true"><i></i><i></i><i></i><i></i></span><strong>4 moedas</strong><span class="tz-scale-use">Prancha e impressão.</span></li>
+      <li><span class="tz-scale-res">4K</span><span class="tz-scale-units" aria-hidden="true"><i></i><i></i><i></i></span><strong>3 moedas</strong><span class="tz-scale-use">Prancha e impressão.</span></li>
+      <li><span class="tz-scale-res">360°</span><span class="tz-scale-units" aria-hidden="true"><i></i><i></i><i></i></span><strong>3 moedas</strong><span class="tz-scale-use">O ambiente inteiro, para olhar em volta.</span></li>
     </ul>
   </section>
 
@@ -84,14 +85,14 @@
       <h2 class="ec-title">Qual faz mais sentido.</h2>
     </div>
     <div class="tz-table-scroll">
-      <table class="tz-table">
-        <thead><tr><th></th><th>Plano mensal</th><th>Moedas avulsas</th></tr></thead>
+      <table class="tz-table tz-table--stack tz-table--duo" role="table">
+        <thead role="rowgroup"><tr role="row"><td role="cell"></td><th role="columnheader" scope="col">Plano mensal</th><th role="columnheader" scope="col">Moedas avulsas</th></tr></thead>
         <tbody>
-          <tr><th>Como paga</th><td>Cartão, cobrança automática todo mês</td><td>Pix ou cartão, uma vez</td></tr>
-          <tr><th>Quando as moedas entram</th><td>A cada cobrança aprovada</td><td>Logo depois do pagamento</td></tr>
-          <tr><th>Validade</th><td>Até a próxima renovação; a sobra do mês zera</td><td>Não expiram</td></tr>
-          <tr><th>Preço por moeda</th><td>Menor nos planos maiores</td><td>Fixo, <span data-coin-price>por moeda</span></td></tr>
-          <tr><th>Ideal para</th><td>Quem gera imagens todo mês</td><td>Projetos pontuais ou completar o saldo do mês</td></tr>
+          <tr role="row"><th role="rowheader" scope="row">Como paga</th><td role="cell" data-l="Plano mensal">Cartão, cobrança automática todo mês</td><td role="cell" data-l="Moedas avulsas">Pix ou cartão, uma vez</td></tr>
+          <tr role="row"><th role="rowheader" scope="row">Quando as moedas entram</th><td role="cell" data-l="Plano mensal">A cada cobrança aprovada</td><td role="cell" data-l="Moedas avulsas">Logo depois do pagamento</td></tr>
+          <tr role="row"><th role="rowheader" scope="row">Validade</th><td role="cell" data-l="Plano mensal">Até a próxima renovação; a sobra do mês zera</td><td role="cell" data-l="Moedas avulsas">Não expiram</td></tr>
+          <tr role="row"><th role="rowheader" scope="row">Preço por moeda</th><td role="cell" data-l="Plano mensal">Menor nos planos maiores</td><td role="cell" data-l="Moedas avulsas">Menor nos pacotes maiores</td></tr>
+          <tr role="row"><th role="rowheader" scope="row">Ideal para</th><td role="cell" data-l="Plano mensal">Quem gera imagens todo mês</td><td role="cell" data-l="Moedas avulsas">Projetos pontuais ou completar o saldo do mês</td></tr>
         </tbody>
       </table>
     </div>
@@ -150,7 +151,7 @@
   <span class="tz-log">pagamento processado pelo Mercado Pago · <a href="termos.html">termos e privacidade</a> · <a href="https://wa.me/5514998564066" target="_blank" rel="noopener noreferrer">whatsapp</a></span>
 </footer>
 
-<script src="toolz/planos-ui.js?v=2"></script>
+<script src="toolz/planos-ui.js?v=4"></script>
 <script src="toolz/nav.js?v=2"></script>
 </body>
 </html>

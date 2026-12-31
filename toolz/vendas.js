@@ -26,7 +26,7 @@ const VENDAS_ABERTAS = false;
     suspended: 'Conta suspensa. Fale com a enlabs.',
     no_account: 'Conta suspensa. Fale com a enlabs.',
     bad_plan: 'Plano indisponível. Atualize a página.',
-    bad_quantity: 'Escolha de 1 a 500 moedas.',
+    bad_quantity: 'Escolha um pacote de moedas.',
     bad_email: 'Confira o e-mail da sua conta Mercado Pago.',
     already_subscribed: 'Você já tem um plano ativo. Cancele o atual para trocar.',
     no_subscription: 'Você não tem plano ativo.',
@@ -64,7 +64,19 @@ const VENDAS_ABERTAS = false;
 
   function errorText(code) { return ERRORS[code] || ERRORS.server; }
 
-  // Preços sempre do servidor (centavos → "R$ 70" ou "R$ 4,00").
+  // Tabela mostrada enquanto as vendas estão fechadas. Com VENDAS_ABERTAS = true, tudo vem do servidor,
+  // para o site nunca mostrar um preço diferente do cobrado. Antes de abrir, o servidor (ação "plans")
+  // precisa devolver estes planos (kind "monthly") e pacotes (kind "pack"), e "buy_coins" cobrar o preço do pacote.
+  var TABELA = [
+    { id: 'essencial', kind: 'monthly', name: 'Essencial', coins: 100, price_cents: 8990 },
+    { id: 'pro', kind: 'monthly', name: 'Pro', coins: 180, price_cents: 11990 },
+    { id: 'estudio', kind: 'monthly', name: 'Estúdio', coins: 400, price_cents: 21990 },
+    { id: 'pacote_30', kind: 'pack', name: '30 moedas', coins: 30, price_cents: 2900 },
+    { id: 'pacote_80', kind: 'pack', name: '80 moedas', coins: 80, price_cents: 6900 },
+    { id: 'pacote_200', kind: 'pack', name: '200 moedas', coins: 200, price_cents: 14900 }
+  ];
+
+  // Preços em centavos (centavos → "R$ 29" ou "R$ 89,90").
   function money(cents, decimals) {
     var v = cents / 100;
     var d = decimals == null ? (Number.isInteger(v) ? 0 : 2) : decimals;
@@ -74,13 +86,10 @@ const VENDAS_ABERTAS = false;
   var plansPromise = null;
   function plans() {
     if (!plansPromise) {
-      plansPromise = billing('plans').then(function (r) {
+      plansPromise = (VENDAS_ABERTAS ? billing('plans') : Promise.resolve({ plans: TABELA })).then(function (r) {
         var list = r.plans || [];
-        return {
-          monthly: list.filter(function (p) { return p.kind === 'monthly'; }).sort(function (a, b) { return a.coins - b.coins; }),
-          coin: list.filter(function (p) { return p.kind === 'coin'; })[0] || null,
-          all: list
-        };
+        function kind(k) { return list.filter(function (p) { return p.kind === k; }).sort(function (a, b) { return a.coins - b.coins; }); }
+        return { monthly: kind('monthly'), packs: kind('pack') };
       });
       plansPromise.catch(function () { plansPromise = null; });
     }

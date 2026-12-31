@@ -192,7 +192,7 @@
 .ct-plan{background:var(--graphite);padding:24px;display:flex;flex-direction:column;gap:12px;border-top:1px solid var(--line-strong);}
 .ct-plan.is-current{border-top-color:var(--vapor);}
 .ct-plan h3{font:800 26px/1 var(--font-display);letter-spacing:var(--tracking-title);margin:0;color:var(--mist);}
-.ct-plan .ct-plan-price{font:800 40px/1 var(--font-display);letter-spacing:var(--tracking-display);color:var(--mist);margin:0;}
+.ct-plan .ct-plan-price{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px;white-space:nowrap;font:800 clamp(22px,2.4vw,28px)/1 var(--font-display);letter-spacing:var(--tracking-display);color:var(--mist);margin:0;}
 .ct-plan-price small{font:500 12px/1 var(--font-mono);color:var(--smoke);letter-spacing:.04em;}
 .ct-plan p{margin:0;color:var(--smoke);font-size:14px;}
 .ct-plan .ec-btn,.ct-plan .ct-badge{margin-top:auto;}
@@ -240,3 +240,9 @@
   .ct-yield{grid-template-columns:1fr 1fr 1fr;gap:10px;}
   .ct-yield strong{font-size:26px;}
 }
+
+/* pacotes avulsos */
+.ct-packs{display:flex;flex-direction:column;border-bottom:1px solid var(--line-strong);}
+.ct-pack{display:flex;align-items:center;gap:12px;min-height:48px;border-top:1px solid var(--line-strong);color:var(--mist);cursor:pointer;}
+.ct-pack input{accent-color:var(--ember);width:18px;height:18px;margin:0;}
+.ct-pack b{margin-left:auto;}

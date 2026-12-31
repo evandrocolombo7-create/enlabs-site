@@ -83,10 +83,12 @@
         $('[data-chosen-name]').textContent = plan.name;
         $('[data-chosen-price]').textContent = V.money(plan.price_cents) + '/mês';
         $('[data-chosen-coins]').textContent = coins(plan.coins) + ' por mês';
-      } else if (p.coin) {
+      } else {
+        var pack = p.packs.filter(function (x) { return x.coins === wantQty; })[0];
+        if (!pack) return;
         $('[data-chosen-label]').textContent = 'Moedas avulsas';
-        $('[data-chosen-name]').textContent = coins(wantQty);
-        $('[data-chosen-price]').textContent = V.money(wantQty * p.coin.price_cents, 2);
+        $('[data-chosen-name]').textContent = coins(pack.coins);
+        $('[data-chosen-price]').textContent = V.money(pack.price_cents);
         $('[data-chosen-coins]').textContent = 'Pix ou cartão · não expiram';
       }
       box.hidden = false;
@@ -180,10 +182,9 @@
 
   onSubmit('comprar', {
     validate: function (f) {
-      var q = parseInt(f.quantity.value, 10);
-      if (!(q >= 1 && q <= 500)) return V.errorText('bad_quantity');
+      if (!chosenPack()) return V.errorText('bad_quantity');
     },
-    send: function (f) { return V.billing('buy_coins', { quantity: parseInt(f.quantity.value, 10) }); },
+    send: function (f) { return V.billing('buy_coins', { quantity: chosenPack().coins }); },
     done: function (f, r) { location.href = r.checkout_url; },
     error: billingError
   });
@@ -233,7 +234,7 @@
   function renderAccount() {
     bind('email', me.email);
     bind('balance', me.balance);
-    bind('balanceHint', coins(me.balance) + ' para gerar · 1K = 1, 2K = 2, 4K = 4');
+    bind('balanceHint', coins(me.balance) + ' para gerar · 1K = 1, 2K = 2, 4K = 3, 360° = 3');
     bind('monthly', me.monthly);
     bind('monthlyHint', me.monthly > 0 && me.monthly_expires_at ? 'Valem até ' + dateLong(me.monthly_expires_at) + '.' : 'Sem moedas do plano agora.');
     bind('extra', me.extra);
@@ -242,7 +243,7 @@
     renderSub();
     renderPlans();
     renderPayments();
-    renderBuyTotal();
+    renderPacks();
   }
 
   function renderSub() {
@@ -296,14 +297,23 @@
       }).join('') + '</tbody></table></div>';
   }
 
-  var qty = $('[data-form="comprar"]').quantity;
-  if (wantQty) qty.value = Math.max(1, Math.min(500, wantQty));
-  function renderBuyTotal() {
-    var q = Math.max(1, Math.min(500, parseInt(qty.value, 10) || 1));
-    $('[data-buy-total]').innerHTML = plans && plans.coin
-      ? coins(q) + ' = <b class="ct-strong-inline">' + V.money(q * plans.coin.price_cents, 2) + '</b>' : '';
+  // pacotes avulsos: o servidor recebe a quantidade de moedas do pacote escolhido
+  function chosenPack() {
+    var on = $('[data-form="comprar"] input[name="quantity"]:checked');
+    return on && plans ? plans.packs.filter(function (p) { return p.coins === Number(on.value); })[0] : null;
   }
-  qty.addEventListener('input', renderBuyTotal);
+  function renderPacks() {
+    var form = $('[data-form="comprar"]');
+    var list = plans ? plans.packs : [];
+    var current = chosenPack();
+    var selected = current ? current.coins : wantQty;
+    if (!list.some(function (p) { return p.coins === selected; })) selected = list.length ? list[0].coins : null;
+    $('[type="submit"]', form).hidden = !list.length;
+    $('[data-packs]', form).innerHTML = list.length ? list.map(function (p) {
+      return '<label class="ct-pack"><input type="radio" name="quantity" value="' + p.coins + '"' + (p.coins === selected ? ' checked' : '') + '>' +
+        '<span>' + coins(p.coins) + '</span><b class="ct-strong-inline">' + V.money(p.price_cents) + '</b></label>';
+    }).join('') : '<p class="ct-sub-line">Pacotes indisponíveis agora. Tente de novo em instantes.</p>';
+  }
 
   // volta do Mercado Pago
   function showPaymentReturn() {

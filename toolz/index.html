@@ -6,7 +6,7 @@
 <title>IA Render Lab — render com IA dentro do SketchUp · enlabs</title>
 <meta name="description" content="Plugin para SketchUp que transforma a vista do modelo em imagem realista com IA, sem mudar a forma nem os materiais, com o render alinhado ao wirecolor para pós-produzir no Photoshop.">
 <meta property="og:title" content="IA Render Lab — a IA dá a luz, a forma continua sua">
-<meta property="og:description" content="Render com IA dentro do SketchUp, alinhado ao wirecolor. Beta aberto com 10 moedas grátis.">
+<meta property="og:description" content="Render com IA dentro do SketchUp, alinhado ao wirecolor.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://enlabs.com.br/toolz/">
 <meta property="og:image" content="https://enlabs.com.br/toolz/img/og.jpg">
@@ -14,8 +14,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Syne:wght@400;500;700;800&display=swap">
 <link rel="stylesheet" href="../assets/css/enlabs.css?v=5">
-<link rel="stylesheet" href="toolz.css?v=11">
-<script src="vendas.js?v=1"></script>
+<link rel="stylesheet" href="toolz.css?v=13">
+<script src="vendas.js?v=2"></script>
 <link rel="icon" href="../favicon.ico" sizes="48x48">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
@@ -40,8 +40,7 @@
 </nav>
 <div class="tz-nav-cta tz-nav-cta--fixa">
   <a class="tz-nav-login so-abertas" href="../conta.html">Entrar</a>
-  <a class="ec-btn so-abertas" href="../planos.html">Ver planos</a>
-  <a class="ec-btn so-fechadas" href="#beta" data-form>Testar grátis</a>
+  <a class="ec-btn" href="#planos">Ver planos</a>
 </div>
 
 <main>
@@ -53,10 +52,10 @@
       <h1 class="tz-hero-title">A IA dá a luz.<br><span>A forma continua sua.</span></h1>
       <p class="tz-lede">O IA Render Lab transforma a vista do seu SketchUp em imagem realista em cerca de 30 segundos. Forma, câmera e materiais seguem o modelo. E o render já sai alinhado com o wirecolor, pronto para o Photoshop.</p>
       <div class="tz-hero-actions">
-        <a class="ec-btn ec-btn--primary" href="#beta" data-form>Testar grátis</a>
+        <a class="ec-btn ec-btn--primary" href="#planos">Ver planos</a>
         <a class="ec-btn" href="#como-funciona">Ver funcionamento</a>
       </div>
-      <span class="tz-hero-note">Beta aberto · 10 moedas para quem responder a pesquisa · SketchUp 2025+ · Windows</span>
+      <span class="tz-hero-note">SketchUp 2025+ · Windows</span>
     </div>
 
     <figure class="tz-hero-media">
@@ -188,7 +187,7 @@
   <section class="tz-section" id="360">
     <div class="tz-section-head tz-section-head--row tz-wrap tz-reveal">
       <h2 class="ec-title">Render 360° do ambiente.</h2>
-      <p class="tz-lede">A panorâmica sai do olho da câmera do SketchUp e a IA renderiza o ambiente inteiro, pelo custo de uma imagem. Arraste para olhar em volta; arraste a linha para comparar com o modelo.</p>
+      <p class="tz-lede">A panorâmica sai do olho da câmera do SketchUp e a IA renderiza o ambiente inteiro, por 3 moedas. Arraste para olhar em volta; arraste a linha para comparar com o modelo.</p>
     </div>
     <div class="tz-pano-tabs tz-wrap" role="tablist" data-pano-tabs>
       <button type="button" role="tab" aria-selected="true" class="is-on" data-a="img/pano-lareira-vista.jpg" data-b="img/pano-lareira-render.jpg" data-log="estar com lareira · 360° · 4K · 2:1 · sem prompt">Estar · 4K</button>
@@ -313,12 +312,12 @@
     <ul class="tz-scale tz-reveal">
       <li><span class="tz-scale-res">1K</span><span class="tz-scale-units" aria-hidden="true"><i></i></span><strong>1 moeda</strong><span class="tz-scale-use">Estudos, aprovação rápida, WhatsApp.</span></li>
       <li><span class="tz-scale-res">2K</span><span class="tz-scale-units" aria-hidden="true"><i></i><i></i></span><strong>2 moedas</strong><span class="tz-scale-use">Apresentação ao cliente.</span></li>
-      <li><span class="tz-scale-res">4K</span><span class="tz-scale-units" aria-hidden="true"><i></i><i></i><i></i><i></i></span><strong>4 moedas</strong><span class="tz-scale-use">Prancha e impressão.</span></li>
+      <li><span class="tz-scale-res">4K</span><span class="tz-scale-units" aria-hidden="true"><i></i><i></i><i></i></span><strong>3 moedas</strong><span class="tz-scale-use">Prancha e impressão.</span></li>
+      <li><span class="tz-scale-res">360°</span><span class="tz-scale-units" aria-hidden="true"><i></i><i></i><i></i></span><strong>3 moedas</strong><span class="tz-scale-use">O ambiente inteiro, para olhar em volta.</span></li>
     </ul>
     <div class="tz-coin-notes">
       <p><b>Moedas do plano.</b> Entram a cada cobrança mensal aprovada. Na renovação, a sobra do mês zera.</p>
-      <p><b>Moedas avulsas.</b> <span data-coin-price>Preço por moeda</span> cada, com Pix ou cartão. Não expiram e somam com as do plano.</p>
-      <p><b>Modo demonstração.</b> Teste todo o fluxo do plugin sem internet e sem gastar moedas.</p>
+      <p><b>Moedas avulsas.</b> Pacotes de 30, 80 ou 200, com Pix ou cartão. Não expiram e somam com as do plano.</p>
     </div>
   </section>
 
@@ -326,31 +325,14 @@
   <section class="tz-section tz-section--near tz-wrap" id="planos">
     <div class="tz-section-head tz-reveal">
       <h2 class="ec-title">Plano mensal ou moedas avulsas.</h2>
-      <p class="tz-lede">O plano renova todo mês no cartão. As avulsas você compra quando precisar, com Pix ou cartão, e elas não expiram.</p>
     </div>
+    <div class="tz-sub-head"><h3>Planos mensais</h3><p>No cartão, todo mês. A sobra do mês zera.</p></div>
     <div class="tz-plans" data-plans-monthly>
       <p class="tz-plans-loading tz-log">carregando preços…</p>
     </div>
-    <p class="tz-plans-foot tz-log">pagamento processado pelo Mercado Pago · 1 computador por conta · <a href="../planos.html">ver detalhes dos planos</a><span class="so-abertas"> · <b>●</b> já tem conta? <a href="../conta.html">entrar</a></span></p>
-  </section>
-
-  <!-- beta -->
-  <section class="tz-beta" id="beta">
-    <div class="tz-wrap tz-beta-grid">
-      <div class="tz-section-head">
-        <h2 class="ec-title">Responda a pesquisa e teste com 10 moedas grátis.</h2>
-        <p class="tz-lede">Estamos abrindo o IA Render Lab para um grupo de arquitetos, designers e renderistas. Conte como você faz imagens hoje e receba 10 moedas para testar: 10 imagens em 1K ou 5 em 2K.</p>
-      </div>
-      <div class="tz-beta-act">
-        <ol>
-          <li><span class="ec-label">01</span>Responda a pesquisa (5 minutos).</li>
-          <li><span class="ec-label">02</span>Receba o acesso por e-mail em até 2 dias úteis.</li>
-          <li><span class="ec-label">03</span>Instale pelo Extension Manager e gere.</li>
-        </ol>
-        <a class="ec-btn ec-btn--primary" href="https://wa.me/5514998564066?text=Ol%C3%A1%21%20Quero%20entrar%20no%20beta%20do%20IA%20Render%20Lab%20e%20responder%20a%20pesquisa." target="_blank" rel="noopener noreferrer" data-form>Entrar no beta</a>
-        <span class="tz-log" data-form-nota>abre o WhatsApp da enlabs</span>
-      </div>
-    </div>
+    <div class="tz-sub-head"><h3>Pacotes de moedas avulsas</h3><p>Pix ou cartão, sem mensalidade. Não expiram.</p></div>
+    <div class="tz-plans" data-plans-packs></div>
+    <p class="tz-plans-foot tz-log"><span class="so-fechadas">vendas em breve<i> · </i></span><span>pagamento pelo Mercado Pago<i> · </i></span><span>1 computador por conta<i> · </i></span><a href="../planos.html">ver detalhes dos planos</a><span class="so-abertas"><i> · </i>já tem conta? <a href="../conta.html">entrar</a></span></p>
   </section>
 
   <!-- dúvidas -->
@@ -401,8 +383,8 @@
   <!-- final -->
   <section class="tz-section tz-wrap">
     <div class="tz-final tz-reveal">
-      <h2 class="ec-title">Teste no seu próprio projeto.</h2>
-      <a class="ec-btn ec-btn--primary" href="#beta" data-form>Testar grátis</a>
+      <h2 class="ec-title">Use no seu próprio projeto.</h2>
+      <a class="ec-btn ec-btn--primary" href="#planos">Ver planos</a>
       <div class="tz-socials">
         <a href="https://instagram.com/enlabs.studio" target="_blank" rel="noopener noreferrer">Instagram</a>
         <a href="https://wa.me/5514998564066" target="_blank" rel="noopener noreferrer">WhatsApp</a>
@@ -420,18 +402,9 @@
 </footer>
 
 <script src="pano.js?v=2"></script>
-<script src="planos-ui.js?v=2"></script>
+<script src="planos-ui.js?v=4"></script>
 <script>
 (function(){
-  // Link do formulário da pesquisa (01_PESQUISA_BETA). Enquanto vazio, "Testar grátis" leva à seção #beta e "Entrar no beta" abre o WhatsApp.
-  var FORM_URL = '';
-  if (FORM_URL) {
-    document.querySelectorAll('[data-form]').forEach(function(a){
-      a.href = FORM_URL; a.target = '_blank'; a.rel = 'noopener noreferrer';
-    });
-    document.querySelector('[data-form-nota]').remove();
-  }
-
   // antes / depois
   document.querySelectorAll('[data-compare]').forEach(function(box){
     var range = box.querySelector('input');
