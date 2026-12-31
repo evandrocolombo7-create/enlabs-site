@@ -310,7 +310,7 @@
 }
 .tz-plan-price{
   margin:8px 0 0;font-family:var(--font-display);font-weight:800;letter-spacing:var(--tracking-display);
-  font-size:clamp(48px,5vw,72px);line-height:1;color:var(--mist);display:flex;align-items:flex-start;gap:6px;
+  font-size:clamp(40px,3.6vw,54px);line-height:1;color:var(--mist);display:flex;flex-wrap:wrap;align-items:flex-start;gap:6px;
 }
 .tz-plan-price span{font:500 14px/1 var(--font-mono);letter-spacing:.06em;color:var(--smoke);margin-top:10px;}
 .tz-plan-price small{font:500 13px/1 var(--font-mono);letter-spacing:.04em;color:var(--smoke);align-self:flex-end;margin-bottom:8px;}
